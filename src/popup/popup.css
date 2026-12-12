@@ -1,0 +1,234 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--qs-bg);
+  color: var(--qs-ink);
+  font-family: var(--qs-font-sans);
+}
+
+.qs-popup-shell {
+  width: 460px;
+  min-height: 540px;
+  max-height: 600px;
+  display: flex;
+  flex-direction: column;
+  background: var(--qs-bg);
+  color: var(--qs-ink);
+}
+
+.qs-popup-shell.is-embedded {
+  width: 100%;
+  min-height: 560px;
+  max-height: 640px;
+  border: 1px solid var(--qs-border-strong);
+  border-radius: var(--qs-radius-xl);
+  box-shadow: var(--qs-shadow-md);
+  overflow: hidden;
+}
+
+.qs-popup-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 11px 14px;
+  background: var(--qs-surface);
+  border-bottom: 1px solid var(--qs-border);
+  flex-shrink: 0;
+}
+
+.qs-popup-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.qs-popup-seal {
+  color: var(--qs-accent);
+  display: inline-flex;
+}
+
+.qs-popup-title {
+  margin: 0;
+  font-family: var(--qs-font-serif);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.qs-popup-tabs {
+  display: inline-flex;
+  background: var(--qs-surface-muted);
+  border-radius: 999px;
+  padding: 2px;
+  gap: 2px;
+}
+
+.qs-tab-btn {
+  border: none;
+  background: transparent;
+  color: var(--qs-ink-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  font-family: inherit;
+  padding: 4px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 130ms ease, color 130ms ease;
+}
+
+.qs-tab-btn:hover {
+  color: var(--qs-ink);
+}
+
+.qs-tab-btn.is-active {
+  background: var(--qs-surface);
+  color: var(--qs-ink);
+  box-shadow: var(--qs-shadow-sm);
+}
+
+.qs-popup-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 29px;
+  height: 29px;
+  border: 1px solid var(--qs-border);
+  border-radius: var(--qs-radius-sm);
+  background: transparent;
+  color: var(--qs-ink-secondary);
+  cursor: pointer;
+  transition: all 130ms ease;
+}
+
+.qs-popup-icon-btn:hover {
+  background: var(--qs-surface-muted);
+  color: var(--qs-ink);
+  border-color: var(--qs-border-strong);
+}
+
+.qs-setup-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 14px;
+  background: var(--qs-accent-soft);
+  border-bottom: 1px solid rgba(184, 59, 42, 0.16);
+  color: var(--qs-accent);
+  font-size: 12px;
+}
+
+.qs-popup-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 13px 14px 16px;
+}
+
+.qs-popup-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.qs-popup-body::-webkit-scrollbar-thumb {
+  background: var(--qs-border-strong);
+  border-radius: 999px;
+}
+
+.qs-list-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.qs-search-input {
+  flex: 1;
+  height: 32px;
+  padding: 0 10px;
+  border: 1px solid var(--qs-border);
+  border-radius: var(--qs-radius-sm);
+  background: var(--qs-surface);
+  color: var(--qs-ink);
+  font-size: 12.5px;
+  font-family: inherit;
+  outline: none;
+}
+
+.qs-search-input:focus {
+  border-color: var(--qs-accent);
+}
+
+.qs-history-item {
+  background: var(--qs-surface);
+  border: 1px solid var(--qs-border);
+  border-radius: var(--qs-radius-md);
+  padding: 11px 12px;
+  margin-bottom: 10px;
+}
+
+.qs-history-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.qs-history-input {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--qs-ink);
+  line-height: 1.45;
+  margin: 0;
+}
+
+.qs-history-time {
+  font-size: 11px;
+  color: var(--qs-ink-muted);
+  white-space: nowrap;
+}
+
+.qs-history-quotes {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.qs-mini-quote {
+  padding: 7px 9px;
+  border-radius: var(--qs-radius-sm);
+  background: var(--qs-surface-muted);
+  cursor: pointer;
+  transition: background 120ms ease;
+}
+
+.qs-mini-quote:hover {
+  background: var(--qs-surface-hover);
+}
+
+.qs-mini-quote-text {
+  font-family: var(--qs-font-serif);
+  font-size: 13.5px;
+  color: var(--qs-ink);
+  line-height: 1.55;
+}
+
+.qs-mini-quote-attr {
+  margin-top: 3px;
+  font-size: 11px;
+  color: var(--qs-ink-secondary);
+}
+
+.qs-popup-footer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 14px;
+  border-top: 1px solid var(--qs-border);
+  background: var(--qs-surface);
+  font-size: 11px;
+  color: var(--qs-ink-muted);
+  flex-shrink: 0;
+}
