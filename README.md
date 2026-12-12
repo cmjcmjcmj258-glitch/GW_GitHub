@@ -26,31 +26,32 @@
 
 ---
 
-## 本地构建与安装到浏览器
+## 安装到 Chrome / Edge / Arc
 
-### 1. 安装依赖并构建扩展
+### 方式一：直接下载安装包（免敲命令，推荐）
+
+1. 打开本仓库的 [Releases 页面](https://github.com/cmjcmjcmj258-glitch/GW_GitHub/releases/latest)，下载最新的 `quotesnap-extension.zip` 并解压到一个文件夹；
+2. 在浏览器地址栏打开 `chrome://extensions`（Edge 为 `edge://extensions`）；
+3. 开启右上角的 **「开发者模式」**；
+4. 点击 **「加载已解压的扩展程序」**，选择刚刚解压出来的文件夹；
+5. 点击扩展图标 → 右上角齿轮打开设置页，填入你的 AI API Key（或直接选用本地 Ollama），点击 **「测试连接」** 即可使用！
+
+### 方式二：从源码本地构建
 
 ```bash
 npm install
 npm run build
 ```
 
-构建完成后会在项目根目录生成 `dist/` 文件夹。
+构建完成后会在项目根目录生成 `dist/` 文件夹，按上述第 2~5 步选择 `dist/` 目录加载即可。
 
-### 2. 加载到 Chrome / Edge / Arc
-
-1. 在浏览器地址栏打开 `chrome://extensions`（Edge 为 `edge://extensions`）；
-2. 开启右上角的 **「开发者模式」**；
-3. 点击 **「加载已解压的扩展程序」**，选择本项目的 `dist/` 目录；
-4. 点击扩展图标 → 右上角齿轮打开设置页，填入你的 AI API Key（或直接选用本地 Ollama），点击 **「测试连接」** 即可使用！
-
-### 3. 打包分享给朋友
+### 打包分享与自动构建
 
 ```bash
 npm run zip
 ```
 
-会生成 `quotesnap-extension.zip`，直接发给朋友解压加载即可。
+会在根目录生成 `quotesnap-extension.zip`。仓库同时配置了 GitHub Actions（`.github/workflows/release.yml`）：每次推送到 `main` 会自动运行测试并打包上传 `.zip` 产物；推送 `v*` 版本标签时会自动发布新的 GitHub Release。
 
 ---
 
